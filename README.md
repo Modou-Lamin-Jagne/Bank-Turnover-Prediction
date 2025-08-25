@@ -17,7 +17,7 @@ This project uses machine learning techniques to analyze customer data and predi
 ```
 Bank-Turnover-Prediction/
 ├── README.md                    # Project documentation
-├── notebook1821fe5392.ipynb    # Main analysis notebook
+├── bankTurnOver.ipynb    # Main analysis notebook
 └── Churn_Modelling.csv         # Customer dataset
 ```
 
@@ -99,7 +99,7 @@ warnings            # Warning control
    ```
 
 3. **Run the analysis**
-   - Open `notebook1821fe5392.ipynb` in Jupyter Notebook or JupyterLab
+   - Open `bankTurnOver.ipynb` in Jupyter Notebook or JupyterLab
    - Execute cells sequentially to reproduce the analysis
 
 ## 📊 Key Features
